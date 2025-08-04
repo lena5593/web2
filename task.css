@@ -1,0 +1,67 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-size: arial;
+
+}
+body{
+    background: #f5f5f5;
+}
+.heart{
+font-size: 1.5em;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.card{
+    background: white;
+    width: 500px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: 0.3s;
+}
+.card>img{
+    width: 100%;
+    border-radius: 10px;
+}
+.card div{
+    padding: 10px;
+}
+.price {
+    font-size: 24px;
+    margin-left: 10px;
+    font-weight: bold;
+    color: #2c3e50;
+    
+}
+.price span{
+    font-size: 24px;
+    font-weight: lighter;
+    text-decoration: line-through;
+    color: #e74c3c;
+    }
+
+.btn{
+    margin: 10px;
+    padding: 10px 20px;
+        background: linear-gradient(#3498db,#2ecc71);
+        transition: transform 0.3;
+        color: white;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        transform: 0.3s;
+        }
+
+.but:hover{
+background: #2ecc71;
+color: black;
+transition:  0.3s;
+    
+}
+.btn:active{
+    transform: scale(1.05);
+}
